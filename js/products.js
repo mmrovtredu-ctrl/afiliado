@@ -1,111 +1,111 @@
 /* =========================================================
    LISTA DE PRODUTOS — edite aqui!
    ---------------------------------------------------------
-   Para cada produto, preencha:
+   Para cada produto:
    - nome:  nome do produto
    - preco: preço em texto (ex: "R$ 149,90")
-   - img:   caminho da foto (coloque as fotos na pasta img/)
-            ex: "img/arbalete.jpg"
-   - link:  seu link de afiliado do Mercado Livre (JÁ PREENCHIDO)
-   - badge: etiqueta opcional (ex: "Mais vendido", "Oferta")
+   - img:   foto do produto (URL do Mercado Livre ou
+            arquivo na pasta img/, ex: "img/mascara.jpg")
+   - link:  seu link de afiliado do Mercado Livre
+   - badge: etiqueta opcional (ex: "Mais vendido")
    - cupom: código de cupom opcional
    ========================================================= */
 
 const PRODUTOS = [
   {
-    nome: "Produto 1 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-1.jpg",
+    nome: "Máscara de Mergulho Cressi Pano 4 — Apneia / Pesca Sub (Preto/Vermelho)",
+    preco: "R$ 314,08",
+    img: "https://http2.mlstatic.com/D_NQ_NP_646762-MLA92826291147_092025-O.webp",
     link: "https://meli.la/2NVwggX",
-    badge: "Recomendado",
+    badge: "Pesca Sub",
     cupom: ""
   },
   {
-    nome: "Produto 2 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-2.jpg",
+    nome: "Lanterna de Mergulho Inton F9 — 3000 Lumens LED 100m",
+    preco: "R$ 599,00",
+    img: "https://http2.mlstatic.com/D_NQ_NP_898558-MLB114057483293_072026-O.webp",
     link: "https://meli.la/2L1Cg87",
-    badge: "",
+    badge: "Pesca Sub",
     cupom: "P9BA92-23UY"
   },
   {
-    nome: "Produto 3 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-3.jpg",
+    nome: "Respirador Snorkel de Mergulho Spiro Cobra com Passador",
+    preco: "R$ 42,71",
+    img: "https://http2.mlstatic.com/D_NQ_NP_999746-MLB88418538388_072025-O.webp",
     link: "https://meli.la/2YHTxpB",
-    badge: "",
+    badge: "Pesca Sub",
     cupom: ""
   },
   {
-    nome: "Produto 4 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-4.jpg",
+    nome: "Bolsa Drenante Sinalização — Arbalete / Arpão / Pesca Sub",
+    preco: "R$ 228,99",
+    img: "https://http2.mlstatic.com/D_NQ_NP_766994-MLB100994655501_122025-O.webp",
     link: "https://meli.la/1BAHmzp",
-    badge: "",
+    badge: "Pesca Sub",
     cupom: ""
   },
   {
-    nome: "Produto 5 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-5.jpg",
+    nome: "Estojo de Pesca Marine Sports MWR270 Water Resistant — 16 divisórias",
+    preco: "R$ 49,25",
+    img: "https://http2.mlstatic.com/D_NQ_NP_808884-MLA99458855320_112025-O.webp",
     link: "https://meli.la/1ZeLHrM",
-    badge: "",
+    badge: "Acessórios",
     cupom: ""
   },
   {
-    nome: "Produto 6 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-6.jpg",
+    nome: "Kit 15 Iscas Artificiais Duras com Olhos 3D",
+    preco: "R$ 69,84",
+    img: "https://http2.mlstatic.com/D_NQ_NP_810611-MLB91221244345_082025-O.webp",
     link: "https://meli.la/1FJgZT2",
-    badge: "",
+    badge: "Iscas",
     cupom: ""
   },
   {
-    nome: "Produto 7 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-7.jpg",
+    nome: "Kit 5 Iscas Artificiais Jumping Jig Sinking de Metal",
+    preco: "R$ 51,90",
+    img: "https://http2.mlstatic.com/D_NQ_NP_811485-MLA110242672327_042026-O.webp",
     link: "https://meli.la/29B2qoq",
-    badge: "",
+    badge: "Iscas",
     cupom: ""
   },
   {
-    nome: "Produto 8 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-8.jpg",
+    nome: "Kit 5 Micro Jig Cromado Pindoquinha + 5 Suporte Hook Premium",
+    preco: "R$ 47,51",
+    img: "https://http2.mlstatic.com/D_NQ_NP_609395-MLB107949807481_032026-O.webp",
     link: "https://meli.la/1an46Au",
-    badge: "",
+    badge: "Iscas",
     cupom: ""
   },
   {
-    nome: "Produto 9 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-9.jpg",
+    nome: "Kit Pesca Molinete Shimano Profissional + Vara 20lb 1,80m",
+    preco: "R$ 339,00",
+    img: "https://http2.mlstatic.com/D_NQ_NP_969642-MLB113560306171_062026-O.webp",
     link: "https://meli.la/31dZuFH",
-    badge: "",
+    badge: "Kit completo",
     cupom: ""
   },
   {
-    nome: "Produto 10 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-10.jpg",
+    nome: "Kit Pesca Carretilha Marine Sports Ventura VT5 + Vara + Linha",
+    preco: "R$ 324,30",
+    img: "https://http2.mlstatic.com/D_NQ_NP_621603-MLB88696275338_072025-O-kit-ppesca-carretilha-marine-sports-ventura-vt5-vara-linha.webp",
     link: "https://meli.la/32ED2P6",
-    badge: "",
+    badge: "Kit completo",
     cupom: ""
   },
   {
-    nome: "Produto 11 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-11.jpg",
+    nome: "Isca Sea Minnow 15cm 33g — Pesca Oceânica Sea Fishing (Rosa)",
+    preco: "R$ 138,89",
+    img: "https://http2.mlstatic.com/D_NQ_NP_687237-MLA96712705323_102025-O.webp",
     link: "https://meli.la/17NgV5v",
-    badge: "",
+    badge: "Iscas",
     cupom: ""
   },
   {
-    nome: "Produto 12 — edite o nome aqui",
-    preco: "R$ 0,00",
-    img: "img/produto-12.jpg",
+    nome: "Isca Artificial Flutuante Sea Minnow 15cm — Água Salgada",
+    preco: "R$ 72,00",
+    img: "https://http2.mlstatic.com/D_NQ_NP_968108-MLA100054731639_122025-O.webp",
     link: "https://meli.la/1M13C61",
-    badge: "",
+    badge: "Iscas",
     cupom: ""
   }
 ];
