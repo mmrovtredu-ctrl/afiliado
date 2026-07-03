@@ -17,25 +17,43 @@
   <header class="header">
     <div class="container header-inner">
       <a href="#" class="logo">
-        <span class="logo-icon">🎣</span>
+        <img class="e3d e3d-logo" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fishing%20pole/3D/fishing_pole_3d.png" alt="" />
         <span class="logo-text">Raphael Ambrosio <strong>SUB</strong></span>
       </a>
       <nav class="nav">
         <a href="#produtos">Produtos</a>
         <a href="#sobre">Sobre</a>
-        <a href="https://www.instagram.com/raphaelambrosiosub/" target="_blank" rel="noopener" class="btn-insta">Instagram</a>
+        <a href="https://www.ambrosios.com.br/" target="_blank" rel="noopener" class="btn-passeio">
+          <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Motor%20boat/3D/motor_boat_3d.png" alt="" />
+          Passeios
+        </a>
+        <a href="https://www.instagram.com/raphaelambrosiosub/" target="_blank" rel="noopener" class="btn-insta">
+          <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Camera%20with%20flash/3D/camera_with_flash_3d.png" alt="" />
+          Instagram
+        </a>
       </nav>
     </div>
   </header>
 
   <!-- ===== HERO ===== -->
   <section class="hero">
-    <div class="hero-overlay"></div>
+    <div class="bubbles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
     <div class="container hero-content">
-      <p class="hero-tag">🌊 Pesca Submarina &amp; Pesca Esportiva</p>
-      <h1>Equipamentos testados e aprovados <span>no fundo do mar</span></h1>
-      <p class="hero-sub">Seleção de produtos que eu uso e recomendo nas minhas pescarias. Compra 100% segura pelo Mercado Livre.</p>
-      <a href="#produtos" class="btn btn-primary">Ver produtos ↓</a>
+      <p class="hero-tag anim anim-1">
+        <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/3D/water_wave_3d.png" alt="" />
+        Pesca Submarina &amp; Pesca Esportiva
+      </p>
+      <h1 class="anim anim-2">Equipamentos testados e aprovados <span>no fundo do mar</span></h1>
+      <p class="hero-sub anim anim-3">Seleção de produtos que eu uso e recomendo nas minhas pescarias. Compra 100% segura pelo Mercado Livre.</p>
+      <div class="hero-ctas anim anim-4">
+        <a href="#produtos" class="btn btn-primary">Ver produtos ↓</a>
+        <a href="https://www.ambrosios.com.br/" target="_blank" rel="noopener" class="btn btn-outline">
+          <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sailboat/3D/sailboat_3d.png" alt="" />
+          Agendar um passeio
+        </a>
+      </div>
     </div>
     <div class="waves" aria-hidden="true">
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,110 480,20 720,50 C960,80 1200,110 1440,60 L1440,120 L0,120 Z" fill="var(--bg)"/></svg>
@@ -45,19 +63,40 @@
   <!-- ===== PRODUTOS ===== -->
   <main id="produtos" class="section">
     <div class="container">
-      <h2 class="section-title">Equipamentos <span>recomendados</span></h2>
-      <p class="section-sub">Clique em "Comprar" e finalize sua compra com segurança no Mercado Livre.</p>
+      <h2 class="section-title reveal">Equipamentos <span>recomendados</span></h2>
+      <p class="section-sub reveal">Clique em "Comprar" e finalize sua compra com segurança no Mercado Livre.</p>
       <div id="product-grid" class="grid"><!-- produtos gerados via js/products.js --></div>
     </div>
   </main>
 
+  <!-- ===== BANNER PASSEIO ===== -->
+  <section class="banner-passeio">
+    <div class="container banner-inner reveal">
+      <img class="e3d e3d-banner" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Motor%20boat/3D/motor_boat_3d.png" alt="" />
+      <div class="banner-texto">
+        <h2>Bora pro mar de verdade?</h2>
+        <p>Agende um passeio de barco com a equipe Ambrósio's e viva essa experiência.</p>
+      </div>
+      <a href="https://www.ambrosios.com.br/" target="_blank" rel="noopener" class="btn btn-coral">Agendar agora →</a>
+    </div>
+  </section>
+
   <!-- ===== SOBRE ===== -->
   <section id="sobre" class="section sobre">
-    <div class="container sobre-inner">
+    <div class="container sobre-inner reveal">
       <div class="sobre-texto">
         <h2 class="section-title">Sobre <span>Raphael Ambrosio Sub</span></h2>
         <p>Apaixonado por pesca submarina, compartilho no Instagram minhas pescarias, dicas e os equipamentos que realmente funcionam debaixo d'água. Aqui você encontra tudo o que eu uso e recomendo, direto no Mercado Livre.</p>
-        <a href="https://www.instagram.com/raphaelambrosiosub/" target="_blank" rel="noopener" class="btn btn-insta-grande">📸 Seguir no Instagram</a>
+        <div class="sobre-ctas">
+          <a href="https://www.instagram.com/raphaelambrosiosub/" target="_blank" rel="noopener" class="btn btn-insta-grande">
+            <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Camera%20with%20flash/3D/camera_with_flash_3d.png" alt="" />
+            Seguir no Instagram
+          </a>
+          <a href="https://www.ambrosios.com.br/" target="_blank" rel="noopener" class="btn btn-coral">
+            <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sailboat/3D/sailboat_3d.png" alt="" />
+            Fazer um passeio
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -66,7 +105,9 @@
   <footer class="footer">
     <div class="container">
       <p class="footer-logo">Raphael Ambrosio <strong>SUB</strong></p>
-      <p class="footer-aviso">Este site participa do programa de afiliados do Mercado Livre. Ao comprar pelos links, você paga o mesmo preço e apoia o meu trabalho. Boas águas! 🌊</p>
+      <p class="footer-aviso">Este site participa do programa de afiliados do Mercado Livre. Ao comprar pelos links, você paga o mesmo preço e apoia o meu trabalho. Boas águas!
+        <img class="e3d" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/3D/water_wave_3d.png" alt="" />
+      </p>
       <p class="footer-copy">© <span id="ano"></span> Raphael Ambrosio Sub — Todos os direitos reservados.</p>
     </div>
   </footer>
