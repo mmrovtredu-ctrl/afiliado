@@ -114,6 +114,27 @@ body {
 .btn-passeio:hover,
 .btn-insta:hover { transform: translateY(-2px); filter: brightness(1.08); }
 
+/* ícone do Instagram (só o símbolo) */
+.insta-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(220, 39, 67, 0.35);
+  transition: transform 0.15s, filter 0.2s;
+}
+
+.insta-icon svg { width: 22px; height: 22px; }
+
+.insta-icon:hover { transform: translateY(-2px) scale(1.05); filter: brightness(1.1); color: #fff; }
+
+.insta-icon-grande { width: 64px; height: 64px; border-radius: 18px; }
+.insta-icon-grande svg { width: 34px; height: 34px; }
+
 /* ===== HERO ===== */
 .hero {
   position: relative;
@@ -506,6 +527,9 @@ body {
     padding: 0.55rem 0;
     font-size: 0.88rem !important;
   }
+
+  .nav .insta-icon { justify-self: center; width: 100%; border-radius: 999px; height: 38px; }
+  .nav .insta-icon svg { width: 20px; height: 20px; }
   .hero { padding: 3.8rem 0 6rem; }
   .hero-ctas .btn { padding: 0.8rem 1.5rem; font-size: 0.92rem; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.95rem; }
